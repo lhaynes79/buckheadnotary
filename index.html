@@ -231,9 +231,9 @@
   /* ─── ABOUT ─── */
   .about-section { background: var(--white); }
   .about-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 6rem; align-items: center; }
-  .about-img-container { position: relative; margin-bottom: 13rem; }
+  .about-img-container { position: relative; margin-bottom: 2rem; }
   .about-img-bg {
-    position: absolute; inset: -20px -20px 20px 20px;
+    position: absolute; inset: -20px -20px auto 20px; height: 550px;
     background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
     border-radius: 3px; z-index: 0;
     opacity: 0.15;
@@ -245,7 +245,7 @@
     box-shadow: 0 20px 60px rgba(0,0,0,0.15);
   }
   .about-credentials {
-    position: absolute; bottom: -14rem; right: -3rem; z-index: 2;
+    position: relative; margin: -3rem -3rem 0 3rem; z-index: 2;
     background: var(--navy);
     padding: 1.5rem; border-radius: 3px;
     box-shadow: 0 10px 40px rgba(0,0,0,0.2);
@@ -469,7 +469,7 @@
     .inst-grid { grid-template-columns: repeat(2, 1fr) !important; }
     .why-grid { grid-template-columns: repeat(2, 1fr); }
     .footer-inner { grid-template-columns: 1fr; }
-    .about-credentials { position: relative; bottom: auto; right: auto; margin-top: 1rem; }
+    .about-credentials { position: relative; bottom: auto; right: auto; margin: 1rem 0 0 0; }
     .about-img-container { margin-bottom: 0; }
     .hero-float-badge { top: 1rem; right: 1rem; }
   }
@@ -671,6 +671,7 @@
           <div class="cred-item"><span>🏥</span> Member, American College of Healthcare Executives (ACHE)</div>
           <div class="cred-item"><span>♿</span> Former Board Director, American Association of People with Disabilities (AAPD)</div>
           <div class="cred-item"><span>🤖</span> SHRM AI+HI Specialty Credential</div>
+          <div class="cred-item"><span>📊</span> Project Management Professional (PMP®)</div>
           <div class="cred-item"><span>🛡️</span> $1 Million E&amp;O Insured</div>
           <div class="cred-item"><span>✅</span> Background Checked</div>
           <div class="cred-item"><span>🎖️</span> Decorated U.S. Army Veteran</div>
@@ -689,7 +690,7 @@
         <p>Buckhead Notary and Apostille Mobile Services, a trade name of Buckhead Regulatory Compliance Partners, LLC, was founded on the belief that Atlanta's organizations and individuals deserve more than just a signature — they deserve a trusted partner who brings unmatched expertise, discretion, and professionalism to every engagement.</p>
         <p>Led by Dr. Lonie Stanford Haynes — holding a D.L.P., M.P.A., M.Sc., PMP<sup style="font-size:0.7em;">®</sup> certification and the SHRM AI+HI Specialty Credential — our firm combines 30+ years of business and law experience, including 20+ years of executive leadership, with the discipline and precision of a U.S. Army veteran. Together, Dr. Haynes and our team bring more than 60 years of combined business experience across the corporate, government, academic and non-profit sectors, including healthcare, education, communications and the military.</p>
         <p>Dr. Haynes's career has always crossed borders. He served with the U.S. Army in West Germany during the Cold War, then returned to Germany with Sprint, partnering with Deutsche Telekom and working in Munich, Hamburg and Frankfurt and across Europe, including France, England, the Netherlands and Scandinavia. With Sprint, AT&amp;T and AmerisourceBergen, where he served as Global Chief Diversity &amp; Inclusion Officer, he led work spanning Asia-Pacific, Europe, the Middle East and Africa, and South America. Today, as founding partner of RD &ndash; Raison d&rsquo;&Ecirc;tre Consultancy Group, he advises clients in the United Kingdom, Singapore and the Middle East, so he knows firsthand how documents, institutions and expectations differ from one country to the next.</p>
-        <p>As a former adjunct professor at Georgetown University&rsquo;s McCourt School of Public Policy, with a doctorate in law and policy from Northeastern University in Boston, a master of science in management from Boston University, a master of public administration from the City University of New York&rsquo;s Baruch College, and an undergraduate degree in political science and government, Dr. Haynes has a firm understanding of the policy behind cross-border documents: the Hague Apostille Convention, embassy and consular legalization, and the rules governments use to decide which foreign records they will accept. That perspective helps clients get each requirement right the first time.</p>
+        <p>As a former adjunct professor at Georgetown University&rsquo;s McCourt School of Public Policy, with a doctorate in law and policy from Northeastern University in Boston, a master of science in management from Boston University, a master of public administration from the City University of New York&rsquo;s Baruch College, and an undergraduate degree in political science and government, Dr. Haynes has a firm understanding of the policy behind cross-border documents: the Hague Apostille Convention, embassy and consular legalization, and the rules governments use to decide which foreign records they will accept. That perspective helps clients get each requirement right the first time. He is also a member of Alpha Phi Alpha Fraternity, Inc. and 100 Black Men of America, Inc.</p>
         <p>We specialize in mobile notary services, apostille authentication, embassy legalization, and complex document signings for corporations, healthcare organizations, universities and law firms across Buckhead, Midtown, Cumberland, Vinings, <span style="white-space:nowrap">Emory–Druid Hills</span>, Dunwoody and Alpharetta.</p>
         <p>We understand that cost, convenience, and trust are paramount when handling your most sensitive documents. That's why we come to you — at your home, office, hospital, or any location — with Saturday appointments and phone lines open 8 a.m. to 10 p.m., seven days a week.</p>
         <a href="#contact" class="btn-primary" style="display:inline-block; margin-top:1.5rem;">Schedule a Consultation</a>
