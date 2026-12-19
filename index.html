@@ -270,6 +270,23 @@
   }
   .about-name { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-top: 0.5rem; font-style: normal; font-weight: 600; }
 
+  /* ─── LEADERSHIP ─── */
+  .leader-section { background: var(--cream); padding: 5rem 3rem; border-bottom: 1px solid rgba(0,0,0,0.08); }
+  .leader-card { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: 320px 1fr; gap: 4rem; align-items: center; }
+  .leader-photo { position: relative; }
+  .leader-photo::before { content: ''; position: absolute; inset: 16px -16px -16px 16px; border: 2px solid var(--gold); border-radius: 3px; z-index: 0; }
+  .leader-photo img { position: relative; z-index: 1; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 3px; box-shadow: 0 20px 50px rgba(0,0,0,0.15); display: block; }
+  .leader-name { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; color: var(--navy); line-height: 1.15; margin: 0.4rem 0 0.3rem; }
+  .leader-title { font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dark); font-weight: 600; margin-bottom: 1.4rem; }
+  .leader-text p { font-size: 0.92rem; line-height: 1.85; color: var(--text-mid); margin-bottom: 1rem; }
+  @media (max-width: 800px) {
+    .leader-section { padding: 4rem 1.5rem; }
+    .leader-card { grid-template-columns: 1fr; gap: 2.5rem; }
+    .leader-photo { max-width: 280px; margin: 0 auto; }
+    .leader-text { text-align: center; }
+    .leader-text .section-label { justify-content: center; }
+  }
+
   /* ─── SERVICES ─── */
   .services-section { background: var(--cream); }
   .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
@@ -703,6 +720,22 @@
         <a href="#contact" class="btn-primary" style="display:inline-block; margin-top:1.5rem;">Schedule a Consultation</a>
         <a href="https://www.linkedin.com/in/loniehaynes/" target="_blank" rel="noopener" class="btn-outline" style="display:inline-block; margin-top:1.5rem; margin-left:0.6rem; color:var(--navy); border-color:var(--gold);">Dr. Haynes on LinkedIn</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section class="leader-section" id="leadership">
+  <div class="leader-card">
+    <div class="leader-photo">
+      <img src="images/stephanie-watson.jpg" alt="Stephanie Laverne Watson, M.A., Managing Partner">
+    </div>
+    <div class="leader-text">
+      <div class="section-label">Firm Leadership</div>
+      <h3 class="leader-name">Stephanie Laverne Watson, M.A.</h3>
+      <div class="leader-title">Managing Partner</div>
+      <p>Stephanie Laverne Watson is Managing Partner of Buckhead Regulatory Compliance Partners, LLC, the parent company of Buckhead Notary and Apostille Mobile Services, where she leads the firm&rsquo;s marketing and operations. She brings more than 30 years of experience across business and education.</p>
+      <p>Ms. Watson began her career as a junior accountant with the Chrysler Corporation after earning her undergraduate business degree in management from Southern Illinois University Edwardsville. For more than 10 years, she worked in advertising, and her volunteering with youth led her to pursue a teacher&rsquo;s certification in math. She later earned her master&rsquo;s in instruction and curriculum design from the University of Arizona. Her background gives her a practical command of business operations and public administration, and a focus on ensuring every client engagement runs smoothly from first call to final signature.</p>
     </div>
   </div>
 </section>
