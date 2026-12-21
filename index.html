@@ -270,6 +270,27 @@
   }
   .about-name { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-top: 0.5rem; font-style: normal; font-weight: 600; }
 
+  /* ─── VETERAN & DISABILITY ADVOCACY ─── */
+  .vet-section { background: var(--navy); padding: 5rem 3rem; color: white; }
+  .vet-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .vet-photo figure { margin: 0; }
+  .vet-photo img { width: 100%; max-width: 480px; display: block; border: 6px solid #F3EEE2; box-shadow: 0 20px 50px rgba(0,0,0,0.45); transform: rotate(-1.5deg); }
+  .vet-photo figcaption { font-size: 0.72rem; color: rgba(255,255,255,0.55); margin-top: 1rem; font-style: italic; letter-spacing: 0.02em; }
+  .vet-label { font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.8rem; }
+  .vet-label::before { content: ''; width: 30px; height: 1px; background: var(--gold); }
+  .vet-title { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; line-height: 1.1; margin: 0 0 1.4rem; color: white; }
+  .vet-title em { color: var(--gold-light); font-style: italic; }
+  .vet-text p { font-size: 0.92rem; line-height: 1.85; color: rgba(255,255,255,0.75); margin-bottom: 1rem; }
+  .vet-badges { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.6rem 0 0; }
+  .vet-badge { border: 1px solid var(--gold); color: var(--gold-light); padding: 0.6rem 1rem; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; border-radius: 2px; display: inline-flex; align-items: center; gap: 0.5rem; }
+  .vet-badge span { color: var(--gold); }
+  @media (max-width: 860px) {
+    .vet-section { padding: 4rem 1.5rem; }
+    .vet-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+    .vet-photo img { margin: 0 auto; }
+    .vet-photo figcaption { text-align: center; }
+  }
+
   /* ─── LEADERSHIP ─── */
   .leader-section { background: var(--cream); padding: 5rem 3rem; border-bottom: 1px solid rgba(0,0,0,0.08); }
   .leader-card { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: 320px 1fr; gap: 4rem; align-items: center; }
@@ -719,6 +740,30 @@
         <p>We understand that cost, convenience, and trust are paramount when handling your most sensitive documents. That's why we come to you — at your home, office, hospital, or any location — with Saturday appointments and phone lines open 8 a.m. to 10 p.m., seven days a week.</p>
         <a href="#contact" class="btn-primary" style="display:inline-block; margin-top:1.5rem;">Schedule a Consultation</a>
         <a href="https://www.linkedin.com/in/loniehaynes/" target="_blank" rel="noopener" class="btn-outline" style="display:inline-block; margin-top:1.5rem; margin-left:0.6rem; color:var(--navy); border-color:var(--gold);">Dr. Haynes on LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VETERAN & DISABILITY ADVOCACY -->
+<section class="vet-section" id="veterans">
+  <div class="vet-inner">
+    <div class="vet-photo">
+      <figure>
+        <img src="images/brigade-west-germany-1984.jpg" alt="Dr. Haynes's U.S. Army unit assembled in formation in West Germany, 1984">
+        <figcaption>Dr. Haynes's brigade, West Germany, 1984</figcaption>
+      </figure>
+    </div>
+    <div class="vet-text">
+      <div class="vet-label">Service &amp; Advocacy</div>
+      <h2 class="vet-title">Veteran-Owned.<br><em>Disability-Inclusive.</em></h2>
+      <p>Dr. Haynes served in the U.S. Army in West Germany during the Cold War and later in the Georgia Army National Guard, carrying on three generations of military service in his family.</p>
+      <p>A former board director of the American Association of People with Disabilities, he has spent his career helping employers recruit, hire and retain veterans and people with disabilities in line with Section 503 of the Rehabilitation Act and VEVRAA.</p>
+      <p>We bring that commitment to every client, and help organizations do the same.</p>
+      <div class="vet-badges">
+        <div class="vet-badge"><span>★</span> U.S. Army Veteran</div>
+        <div class="vet-badge"><span>★</span> Georgia Army National Guard</div>
+        <div class="vet-badge"><span>♿</span> Disability Inclusion Advocate</div>
       </div>
     </div>
   </div>
