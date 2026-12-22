@@ -385,6 +385,17 @@
   .coverage-content { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-top: 3rem; }
   .coverage-skyline { border-radius: 3px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.12); }
   .coverage-skyline img { width: 100%; height: 350px; object-fit: cover; display: block; }
+  .nwga-card { margin-top: 4rem; background: white; border-top: 3px solid var(--gold); box-shadow: 0 15px 45px rgba(0,0,0,0.08); padding: 3rem; display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: start; }
+  .nwga-flag { display: inline-block; background: var(--navy); color: var(--gold-light); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; padding: 0.4rem 0.8rem; margin-bottom: 1rem; }
+  .nwga-title { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--navy); line-height: 1.15; margin: 0 0 1rem; }
+  .nwga-title em { color: var(--gold-dark); }
+  .nwga-card p { font-size: 0.88rem; color: var(--text-mid); line-height: 1.8; margin-bottom: 1.4rem; }
+  .nwga-list { list-style: none; padding: 0; margin: 0; }
+  .nwga-list li { font-size: 0.85rem; color: var(--text-mid); line-height: 1.7; padding: 0.9rem 0 0.9rem 1.6rem; border-bottom: 1px solid var(--cream-dark); position: relative; }
+  .nwga-list li:last-child { border-bottom: none; }
+  .nwga-list li::before { content: '◆'; position: absolute; left: 0; top: 0.9rem; color: var(--gold); font-size: 0.7rem; }
+  .nwga-list strong { color: var(--navy); }
+  @media (max-width: 860px) { .nwga-card { grid-template-columns: 1fr; padding: 2rem 1.5rem; gap: 1.5rem; } }
   .counties-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem; margin-top: 1.5rem; }
   .county-tag {
     background: var(--white); border: 1px solid rgba(201,168,76,0.3);
@@ -1254,6 +1265,29 @@
           <img src="images/buckhead-skyline.jpg" alt="Atlanta Buckhead Skyline">
         </div>
       </div>
+    </div>
+
+    <!-- NORTHWEST & WEST GEORGIA -->
+    <div class="nwga-card">
+      <div>
+        <div class="nwga-flag">By Appointment</div>
+        <h3 class="nwga-title">Northwest &amp; West Georgia: <em>I-75 and I-20 Corridors</em></h3>
+        <p>Corporate and international workforce services for manufacturers and employers across Northwest and West Georgia, from flooring and wire and cable makers to the region&rsquo;s growing international automotive and battery industry. Dr. Haynes has deep family roots in the region, and we schedule on-site days at your plant or office to process documents for your whole team in one visit.</p>
+        <div class="counties-grid">
+          <div class="county-tag">Cartersville</div>
+          <div class="county-tag">Kingston</div>
+          <div class="county-tag">Rome</div>
+          <div class="county-tag">Calhoun</div>
+          <div class="county-tag">Dalton</div>
+          <div class="county-tag">Carrollton</div>
+        </div>
+      </div>
+      <ul class="nwga-list">
+        <li><strong>Form I-9 verification</strong>: on-site employment eligibility verification for new hires and transferring staff</li>
+        <li><strong>Apostilles for international staff</strong>: diplomas, marriage and birth records, and background checks for employees and families relocating to or from Korea and other Hague countries</li>
+        <li><strong>Corporate notarizations</strong>: HR, relocation, real estate and vendor documents</li>
+        <li><strong>Veteran &amp; disability hiring compliance</strong>: VEVRAA and Section 503 guidance for federal contractors</li>
+      </ul>
     </div>
   </div>
 </section>
