@@ -275,6 +275,31 @@
   .estate-collage img { width: 100%; height: 100%; object-fit: cover; border-radius: 3px; box-shadow: 0 10px 30px rgba(0,0,0,0.12); display: block; }
   .estate-collage .ec-main { grid-column: 1 / 3; }
   @media (max-width: 860px) { .estate-head { grid-template-columns: 1fr; gap: 2rem; } .estate-collage { justify-self: center; } }
+  /* ─── INTERNATIONAL EMPLOYERS ─── */
+  .intl-emp { background: var(--white, #fff); }
+  .ie-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 1fr; gap: 4rem; align-items: center; }
+  .ie-lead { font-size: 0.92rem; color: var(--text-mid); line-height: 1.85; margin-bottom: 1rem; }
+  .ie-de { color: var(--gold-dark); font-weight: 600; font-style: italic; }
+  .ie-list { list-style: none; padding: 0; margin: 0; border-top: 3px solid var(--gold); background: var(--cream); padding: 1.5rem 2rem; box-shadow: 0 15px 45px rgba(0,0,0,0.06); }
+  .ie-list li { font-size: 0.86rem; color: var(--text-mid); line-height: 1.7; padding: 0.8rem 0 0.8rem 1.6rem; border-bottom: 1px solid var(--cream-dark); position: relative; }
+  .ie-list li:last-child { border-bottom: none; }
+  .ie-list li::before { content: '◆'; position: absolute; left: 0; top: 0.8rem; color: var(--gold); font-size: 0.7rem; }
+  .ie-list strong { color: var(--navy); }
+  /* ─── CORPORATE PARTNERS ─── */
+  .partners-sec { background: var(--navy); color: white; }
+  .pt-inner { max-width: 1100px; margin: 0 auto; text-align: center; }
+  .partners-sec .section-label { justify-content: center; }
+  .partners-sec .section-title { color: white; }
+  .partners-sec .section-title em { color: var(--gold-light); }
+  .pt-lead { font-size: 0.95rem; color: rgba(255,255,255,0.75); line-height: 1.8; max-width: 760px; margin: 0 auto 2.5rem; }
+  .pt-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; text-align: left; }
+  .pt-item { border: 1px solid rgba(201,168,76,0.35); border-top: 3px solid var(--gold); padding: 1.4rem; background: rgba(255,255,255,0.03); }
+  .pt-item strong { display: block; color: var(--gold-light); font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; margin-bottom: 0.5rem; }
+  .pt-item span { font-size: 0.82rem; color: rgba(255,255,255,0.7); line-height: 1.7; }
+  .pt-ctas { margin-top: 2.5rem; display: flex; align-items: center; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
+  .pt-phone { color: rgba(255,255,255,0.75); font-size: 0.85rem; text-decoration: none; }
+  @media (max-width: 860px) { .ie-inner { grid-template-columns: 1fr; gap: 2rem; } .pt-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .pt-grid { grid-template-columns: 1fr; } }
   /* ─── VETERAN & DISABILITY ADVOCACY ─── */
   .vet-section { background: var(--navy); padding: 5rem 3rem; color: white; }
   .vet-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.25fr 1fr; gap: 4rem; align-items: center; }
@@ -578,6 +603,7 @@
     <a href="#legalization">Legalization</a>
     <a href="#apostille">Apostille</a>
     <a href="#coverage">Coverage</a>
+    <a href="#partners">Partners</a>
     <a href="#contact" class="nav-cta">Book Now</a>
   </div>
 </nav>
@@ -600,7 +626,7 @@
         <span>BRCP</span>
       </div>
       </div>
-      <p class="hero-tagline"><span style="font-size:1.05rem; letter-spacing:0.12em;">Cross-Border Document Strategist</span><span style="margin-top:-0.45rem; font-weight:500; color:#e9dcae;">For Families, Professionals &amp; Global Companies</span></p>
+      <p class="hero-tagline"><span style="font-size:1.05rem; letter-spacing:0.12em;">Cross-Border Document Strategist</span><span style="margin-top:-0.45rem; font-weight:600; color:#e9dcae;">Local Expertise. Global Reach.</span><span style="margin-top:-0.45rem; font-weight:500; color:#e9dcae; font-size:0.72rem; opacity:0.85;">Serving Georgia&rsquo;s Corporations, Institutions &amp; Private Clients</span></p>
       <h1>
         <em>Concierge</em> Notary,<br>
         <strong>Apostille &amp; Document</strong>
@@ -608,10 +634,11 @@
       </h1>
 <p style="font-size:0.8rem; letter-spacing:0.12em; text-transform:uppercase; margin:0.4rem 0 1.4rem; color:var(--gold); font-weight:600;">Concierge Mobile Notary • Apostille • <span style="white-space:nowrap">Embassy Legalization</span></p>
       <p class="hero-desc">
-        Tailored concierge mobile notary and apostille services led by Dr. Lonie Stanford Haynes, serving corporations, estate counsel and wealth managers, and healthcare institutions across Metro Atlanta. Specialized support spanning real estate closings, HIPAA-compliant healthcare documentation, institutional coordination and expedited apostille delivery, with hand-delivered courier service to the state authentication authority and international consulates.
+        Tailored concierge mobile notary and apostille services led by Dr. Lonie Stanford Haynes, serving corporations, estate counsel and wealth managers, and healthcare institutions from our Buckhead base across Metro Atlanta, with statewide and international services by appointment. Specialized support spanning real estate closings, HIPAA-compliant healthcare documentation, institutional coordination and expedited apostille delivery, with hand-delivered courier service to the state authentication authority and international consulates.
       </p>
       <div class="hero-ctas">
         <a href="#contact" class="btn-primary">Schedule Appointment</a>
+        <a href="#partners" class="btn-outline">Corporate Partners</a>
         <a href="tel:+16785228700" class="btn-outline">📞 (678) 522-8700</a>
       </div>
       <div style="display:flex;align-items:center;gap:0.4rem;margin-top:1.4rem;flex-wrap:wrap;">
@@ -623,7 +650,7 @@
       <div class="hero-stats">
         <div class="hero-stat"><strong>20+</strong><span>Years Executive Leadership</span></div>
         <div class="hero-stat"><strong>60+</strong><span>Years Combined Team Experience</span></div>
-        <div class="hero-stat"><strong>5</strong><span>Metro Atlanta Districts Served</span></div>
+        <div class="hero-stat"><strong>7</strong><span>Metro Districts · Statewide by Appointment</span></div>
       </div>
     </div>
     <div class="hero-image-card">
@@ -801,6 +828,7 @@
       <div class="leader-title">Managing Partner</div>
       <p>Stephanie Laverne Watson is Managing Partner of Buckhead Regulatory Compliance Partners, LLC, the parent company of Buckhead Notary and Apostille Mobile Services, where she leads the firm&rsquo;s marketing and operations. She brings more than 30 years of experience across business and education.</p>
       <p>Ms. Watson began her career as a junior accountant with the Chrysler Corporation after earning her undergraduate business degree in management from Southern Illinois University Edwardsville. For more than 10 years, she worked in advertising, and her volunteering with youth led her to pursue a teacher&rsquo;s certification in math. She later earned her master&rsquo;s in instruction and curriculum design from the University of Arizona. Her background gives her a practical command of business operations and public administration, and a focus on ensuring every client engagement runs smoothly from first call to final signature.</p>
+      <p>Ms. Watson is a member of Delta Sigma Theta Sorority, Inc. and a lifelong Girl Scout leader. She has volunteered with the Boys &amp; Girls Clubs and Big Brothers Big Sisters, and has long championed civic engagement and expanded opportunity for women and girls.</p>
     </div>
   </div>
 </section>
@@ -1266,7 +1294,7 @@
     <h2 class="section-title">Serving <em>Buckhead</em> &amp; the GA-400 Corridor</h2>
     <div class="coverage-content">
       <div>
-        <p style="font-size:0.9rem; color:var(--text-mid); line-height:1.8; margin-bottom:1rem;">Based in Atlanta's Buckhead district, we focus on seven of Metro Atlanta's busiest business, residential, medical and academic corridors. Staying close means faster response times, and we know the buildings, campuses, hospitals and consulates in each one. We travel to you: your office, campus, hospital or home.</p>
+        <p style="font-size:0.9rem; color:var(--text-mid); line-height:1.8; margin-bottom:1rem;">Based in Atlanta's Buckhead district, we focus on seven of Metro Atlanta's busiest business, residential, medical and academic corridors. Staying close means faster response times, and we know the buildings, campuses, hospitals and consulates in each one. We travel to you: your office, campus, hospital or home. Beyond these seven districts, we serve corporations and institutions statewide by appointment, including Northwest and West Georgia.</p>
           <div class="counties-grid">
             <div class="county-tag">Buckhead</div>
             <div class="county-tag">Midtown</div>
@@ -1343,6 +1371,44 @@
 </section>
 
 
+<!-- INTERNATIONAL EMPLOYERS -->
+<section class="section intl-emp" id="international">
+  <div class="ie-inner">
+    <div>
+      <div class="section-label">German-American &amp; Global Business</div>
+      <h2 class="section-title">International Employers &amp; <em>Expatriate Workforces</em></h2>
+      <p class="ie-lead">Dr. Haynes served with the U.S. Army in West Germany and later returned to work in Germany with Sprint, alongside Deutsche Telekom, before leading global work across Europe, Asia-Pacific and South America. He understands how international companies operate, and what their people need when they relocate.</p>
+      <p class="ie-lead">We help European and global employers in Georgia move documents and people across borders with discretion and speed. <span class="ie-de">Wir sprechen Deutsch.</span></p>
+    </div>
+    <ul class="ie-list">
+      <li><strong>Relocation documents</strong> for international assignees and their families, notarized and apostilled for use abroad</li>
+      <li><strong>Embassy and consular legalization</strong> for countries outside the Apostille Convention</li>
+      <li><strong>Form I-9 verification</strong> for international hires and intra-company transfers, on site at your office or plant</li>
+      <li><strong>Powers of attorney, real estate and banking documents</strong> for expatriates managing affairs at home or in the U.S.</li>
+      <li><strong>Coordination with Atlanta&rsquo;s consulates</strong> and the Georgia Secretary of State on your team&rsquo;s behalf</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CORPORATE PARTNERS -->
+<section class="section partners-sec" id="partners">
+  <div class="pt-inner">
+    <div class="section-label">For HR, Legal &amp; Procurement Leaders</div>
+    <h2 class="section-title">Become a Corporate or <em>Institutional Partner</em></h2>
+    <p class="pt-lead">For HR executives, general counsel, procurement officers and office managers who need a dependable, ongoing document partner, not a one-off appointment.</p>
+    <div class="pt-grid">
+      <div class="pt-item"><strong>Dedicated point of contact</strong><span>One relationship for every signing, apostille and legalization request.</span></div>
+      <div class="pt-item"><strong>Priority scheduling</strong><span>Same-week and on-site service days at your office, campus or plant.</span></div>
+      <div class="pt-item"><strong>Corporate invoicing</strong><span>Consolidated monthly billing, purchase orders and a W-9 on request.</span></div>
+      <div class="pt-item"><strong>Confidentiality</strong><span>HIPAA-trained, insured, and glad to sign your NDA.</span></div>
+    </div>
+    <div class="pt-ctas">
+      <a href="mailto:info@buckheadnotary.com?subject=Corporate%20Partnership%20Inquiry" class="btn-primary">Become a Corporate Partner</a>
+      <a href="tel:+16785228700" class="pt-phone">or call (678) 522-8700</a>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section class="contact-section section" id="contact">
   <div class="section-inner">
@@ -1390,7 +1456,7 @@
           <div class="contact-icon">📍</div>
           <div class="contact-text">
             <strong>Service Area</strong>
-            <span>Buckhead, Midtown, Cumberland, Vinings, <span style="white-space:nowrap">Emory–Druid Hills</span>, Dunwoody &amp; Alpharetta</span>
+            <span>Buckhead, Midtown, Cumberland, Vinings, <span style="white-space:nowrap">Emory–Druid Hills</span>, Dunwoody &amp; Alpharetta<br>Statewide by appointment, including Northwest &amp; West Georgia</span>
           </div>
         </div>
         <div class="contact-item">
@@ -1483,7 +1549,7 @@
         Buckhead Notary &amp; Apostille
         <span style="color:rgba(255,217,102,0.75); font-size:0.68rem;">Mobile Services</span>
       </div>
-      <p>Doctoral-level expertise and U.S. Army veteran precision serving Buckhead, Midtown, Cumberland, Vinings, <span style="white-space:nowrap">Emory–Druid Hills</span>, Dunwoody and Alpharetta. Your most sensitive documents handled with uncompromising professionalism.</p>
+      <p>Doctoral-level expertise and U.S. Army veteran precision serving Buckhead, Midtown, Cumberland, Vinings, <span style="white-space:nowrap">Emory–Druid Hills</span>, Dunwoody and Alpharetta, with statewide service by appointment. Your most sensitive documents handled with uncompromising professionalism.</p>
       <p style="margin-top:0.8rem; color:rgba(255,255,255,0.55); font-size:0.72rem; line-height:1.7;">2625 Piedmont Road NE, Suite #56-498, Atlanta, GA 30324</p>
       <p style="margin-top:0.4rem; color:rgba(255,255,255,0.55); font-size:0.72rem; line-height:1.7;">Office: Mon–Fri 8 a.m.–5:30 p.m. · Sat 9 a.m.–4 p.m. · Closed Sun<br>Phone: 8 a.m.–10 p.m., 7 days a week (Eastern)</p>
       <p style="margin-top:0.5rem; color:rgba(255,255,255,0.3); font-size:0.7rem;">📞 (678) 522-8700 &nbsp;|&nbsp; <a href="mailto:info@buckheadnotary.com" style="color:inherit">info@buckheadnotary.com</a></p>
@@ -1507,6 +1573,8 @@
         <li><a href="#about">About Dr. Haynes</a></li>
         <li><a href="#apostille">What is an Apostille?</a></li>
         <li><a href="#coverage">Service Area</a></li>
+        <li><a href="#international">International Employers</a></li>
+        <li><a href="#partners">Corporate Partnerships</a></li>
         <li><a href="#contact">Book Appointment</a></li>
         <li><a href="tel:+16785228700">Call Now</a></li>
         <li><a href="https://www.linkedin.com/in/loniehaynes/" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -1514,7 +1582,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <p>Buckhead Notary and Apostille Mobile Services is a trade name of Buckhead Regulatory Compliance Partners, LLC. © 2026 Buckhead Regulatory Compliance Partners, LLC. All rights reserved.</p>
+    <p>Buckhead Notary and Apostille is a trade name of Buckhead Regulatory Compliance Partners, LLC. © 2026 Buckhead Regulatory Compliance Partners, LLC. All rights reserved.</p>
     <p>A notary public is not an attorney and cannot give legal advice.</p>
   </div>
 </footer>
