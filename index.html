@@ -300,6 +300,19 @@
   .pt-phone { color: rgba(255,255,255,0.75); font-size: 0.85rem; text-decoration: none; }
   @media (max-width: 860px) { .ie-inner { grid-template-columns: 1fr; gap: 2rem; } .pt-grid { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 520px) { .pt-grid { grid-template-columns: 1fr; } }
+  /* ─── CORE VALUES ─── */
+  .values-sec { background: var(--cream); padding: 5rem 3rem; border-top: 1px solid rgba(0,0,0,0.06); }
+  .val-inner { max-width: 1100px; margin: 0 auto; text-align: center; }
+  .val-head .section-label { justify-content: center; }
+  .val-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
+  .val-item { background: white; border-top: 3px solid var(--gold); padding: 2rem 1.8rem; box-shadow: 0 12px 35px rgba(0,0,0,0.06); }
+  .val-word { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 600; color: var(--navy); margin-bottom: 0.6rem; }
+  .val-item p { font-size: 0.88rem; color: var(--text-mid); line-height: 1.75; margin: 0; }
+  .val-quote { margin: 2.8rem auto 0; max-width: 760px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.45rem; line-height: 1.5; color: var(--navy); }
+  .val-quote span { display: block; margin-top: 0.8rem; font-family: Montserrat, sans-serif; font-style: normal; font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-dark); }
+  .pt-values { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.3rem; color: var(--gold-light); margin: 2.2rem auto 0; }
+  .footer-values { margin-top: 0.8rem; color: var(--gold) !important; white-space: nowrap; font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; }
+  @media (max-width: 860px) { .values-sec { padding: 4rem 1.5rem; } .val-grid { grid-template-columns: 1fr; } }
   /* ─── VETERAN & DISABILITY ADVOCACY ─── */
   .vet-section { background: var(--navy); padding: 5rem 3rem; color: white; }
   .vet-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.25fr 1fr; gap: 4rem; align-items: center; }
@@ -776,10 +789,10 @@
         <div class="section-label">About Buckhead Notary &amp; Apostille</div>
         <h2 class="section-title">Serving Atlanta with <em>Doctoral-Level</em> Precision</h2>
         <div class="about-quote">
-          <p>"Precision. Professionalism. Trust. Your most important documents are handled with the expertise of a doctoral-level executive and the integrity of a decorated U.S. Army veteran."</p>
+          <p>"Integrity. Candor. Competence. Your most important documents are handled with the competence of a doctoral-level executive and the integrity and candor of a decorated U.S. Army veteran."</p>
           <p class="about-name">— Dr. Lonie Stanford Haynes, Founder &amp; Cross-Border Document Strategist</p>
         </div>
-        <p>Buckhead Notary and Apostille Mobile Services, a trade name of Buckhead Regulatory Compliance Partners, LLC, was founded on the belief that Atlanta's organizations and individuals deserve more than just a signature — they deserve a trusted partner who brings unmatched expertise, discretion, and professionalism to every engagement.</p>
+        <p>Buckhead Notary and Apostille, a trade name of Buckhead Regulatory Compliance Partners, LLC, was founded on the belief that Atlanta's organizations and individuals deserve more than just a signature — they deserve a trusted partner who brings unmatched expertise, discretion, and professionalism to every engagement.</p>
         <p>Our firm is led by Dr. Lonie Stanford Haynes, D.L.P., M.P.A., M.Sc., PMP® — a U.S. Army veteran with more than 30 years of business and law experience, including 20 years in executive leadership. Together, our team brings more than 60 years of combined experience across the corporate, government, academic and non-profit sectors, from healthcare and education to communications and the military.</p>
         <p>Dr. Haynes's career has always crossed borders. He served with the U.S. Army in West Germany during the Cold War, then returned to Germany with Sprint, partnering with Deutsche Telekom and working in Munich, Hamburg and Frankfurt and across Europe, including France, England, the Netherlands and Scandinavia. With Sprint and AT&amp;T, and later as Global Chief Diversity &amp; Inclusion Officer for a Fortune 500 pharmaceutical services company, he led work spanning Asia-Pacific, Europe, the Middle East and Africa, and South America. Today, as founding partner of RD &ndash; Raison d&rsquo;&Ecirc;tre Consultancy Group, he advises clients in the United Kingdom, Singapore and the Middle East, so he knows firsthand how documents, institutions and expectations differ from one country to the next.</p>
         <p>As a former adjunct professor at Georgetown University&rsquo;s McCourt School of Public Policy, with a doctorate in law and policy from Northeastern University in Boston, a master of science in management from Boston University, a master of public administration from the City University of New York&rsquo;s Baruch College, and an undergraduate degree in political science and government, Dr. Haynes has a firm understanding of the policy behind cross-border documents: the Hague Apostille Convention, embassy and consular legalization, and the rules governments use to decide which foreign records they will accept. That perspective helps clients get each requirement right the first time. He is also a member of Alpha Phi Alpha Fraternity, Inc., 100 Black Men of America, Inc. and the National Black MBA Association.</p>
@@ -789,6 +802,22 @@
         <a href="https://www.linkedin.com/in/loniehaynes/" target="_blank" rel="noopener" class="btn-outline" style="display:inline-block; margin-top:1.5rem; margin-left:0.6rem; color:var(--navy); border-color:var(--gold);">Dr. Haynes on LinkedIn</a>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- CORE VALUES -->
+<section class="values-sec" id="values">
+  <div class="val-inner">
+    <div class="val-head">
+      <div class="section-label">Esprit de Corps</div>
+      <h2 class="section-title">Our Core <em>Values</em></h2>
+    </div>
+    <div class="val-grid">
+      <div class="val-item"><div class="val-word">Integrity</div><p>We do what we say, document by document, and the record will always reflect the truth.</p></div>
+      <div class="val-item"><div class="val-word">Candor</div><p>Straight answers on timelines, fees and requirements, even when the news isn&rsquo;t what you hoped to hear.</p></div>
+      <div class="val-item"><div class="val-word">Competence</div><p>Doctoral-level expertise and military precision, so it&rsquo;s done right the first time.</p></div>
+    </div>
+    <blockquote class="val-quote">&ldquo;Integrity, candor and competence were the cornerstones of my military service. They are the foundation of this enterprise.&rdquo;<span>Dr. Lonie S. Haynes, Founder &amp; Managing Principal</span></blockquote>
   </div>
 </section>
 
@@ -806,7 +835,7 @@
       <h2 class="vet-title">Veteran-Owned.<br><em>Disability-Inclusive.</em></h2>
       <p>Dr. Haynes served in the U.S. Army in West Germany during the Cold War and later in the Georgia Army National Guard, carrying on three generations of military service in his family.</p>
       <p>A former board director of the American Association of People with Disabilities, he has spent his career helping employers recruit, hire and retain veterans and people with disabilities in line with Section 503 of the Rehabilitation Act and VEVRAA.</p>
-      <p>We bring that commitment to every client, and help organizations do the same.</p>
+      <p>The esprit de corps of military service, integrity, candor and competence, defines our enterprise and our culture. We bring that commitment to every client, and help organizations do the same.</p>
       <div class="vet-badges">
         <div class="vet-badge"><span>★</span> U.S. Army Veteran</div>
         <div class="vet-badge"><span>★</span> Georgia Army National Guard</div>
@@ -826,7 +855,7 @@
       <div class="section-label">Firm Leadership</div>
       <h3 class="leader-name">Stephanie Laverne Watson, M.A.</h3>
       <div class="leader-title">Managing Partner</div>
-      <p>Stephanie Laverne Watson is Managing Partner of Buckhead Regulatory Compliance Partners, LLC, the parent company of Buckhead Notary and Apostille Mobile Services, where she leads the firm&rsquo;s marketing and operations. She brings more than 30 years of experience across business and education.</p>
+      <p>Stephanie Laverne Watson is Managing Partner of Buckhead Regulatory Compliance Partners, LLC, the parent company of Buckhead Notary and Apostille, where she leads the firm&rsquo;s marketing and operations. She brings more than 30 years of experience across business and education.</p>
       <p>Ms. Watson began her career as a junior accountant with the Chrysler Corporation after earning her undergraduate business degree in management from Southern Illinois University Edwardsville. For more than 10 years, she worked in advertising, and her volunteering with youth led her to pursue a teacher&rsquo;s certification in math. She later earned her master&rsquo;s in instruction and curriculum design from the University of Arizona. Her background gives her a practical command of business operations and public administration, and a focus on ensuring every client engagement runs smoothly from first call to final signature.</p>
       <p>Ms. Watson is a member of Delta Sigma Theta Sorority, Inc. and a lifelong Girl Scout leader. She has volunteered with the Boys &amp; Girls Clubs and Big Brothers Big Sisters, and has long championed civic engagement and expanded opportunity for women and girls.</p>
     </div>
@@ -1129,7 +1158,7 @@
       <div class="why-card">
         <span class="why-icon">🎖️</span>
         <h4>U.S. Army Veteran</h4>
-        <p>Decorated veteran of the U.S. Army and former Georgia National Guardsman. Discipline, precision, and integrity in every engagement.</p>
+        <p>Decorated veteran of the U.S. Army and former Georgia National Guardsman. Integrity, candor and competence, the core values of military service, in every engagement.</p>
       </div>
       <div class="why-card">
         <span class="why-icon">🛡️</span>
@@ -1402,6 +1431,7 @@
       <div class="pt-item"><strong>Corporate invoicing</strong><span>Consolidated monthly billing, purchase orders and a W-9 on request.</span></div>
       <div class="pt-item"><strong>Confidentiality</strong><span>HIPAA-trained, insured, and glad to sign your NDA.</span></div>
     </div>
+    <p class="pt-values">Every partnership is built on integrity and competence, the same standards we hold ourselves to.</p>
     <div class="pt-ctas">
       <a href="mailto:info@buckheadnotary.com?subject=Corporate%20Partnership%20Inquiry" class="btn-primary">Become a Corporate Partner</a>
       <a href="tel:+16785228700" class="pt-phone">or call (678) 522-8700</a>
@@ -1550,6 +1580,7 @@
         <span style="color:rgba(255,217,102,0.75); font-size:0.68rem;">Mobile Services</span>
       </div>
       <p>Doctoral-level expertise and U.S. Army veteran precision serving Buckhead, Midtown, Cumberland, Vinings, <span style="white-space:nowrap">Emory–Druid Hills</span>, Dunwoody and Alpharetta, with statewide service by appointment. Your most sensitive documents handled with uncompromising professionalism.</p>
+      <p class="footer-values">Integrity · Candor · Competence</p>
       <p style="margin-top:0.8rem; color:rgba(255,255,255,0.55); font-size:0.72rem; line-height:1.7;">2625 Piedmont Road NE, Suite #56-498, Atlanta, GA 30324</p>
       <p style="margin-top:0.4rem; color:rgba(255,255,255,0.55); font-size:0.72rem; line-height:1.7;">Office: Mon–Fri 8 a.m.–5:30 p.m. · Sat 9 a.m.–4 p.m. · Closed Sun<br>Phone: 8 a.m.–10 p.m., 7 days a week (Eastern)</p>
       <p style="margin-top:0.5rem; color:rgba(255,255,255,0.3); font-size:0.7rem;">📞 (678) 522-8700 &nbsp;|&nbsp; <a href="mailto:info@buckheadnotary.com" style="color:inherit">info@buckheadnotary.com</a></p>
